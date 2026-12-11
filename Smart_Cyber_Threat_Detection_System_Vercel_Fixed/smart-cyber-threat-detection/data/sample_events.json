@@ -1,0 +1,47 @@
+[
+  {
+    "timestamp": "2026-12-10T08:10:00Z",
+    "source_ip": "203.0.113.10",
+    "username": "admin",
+    "device": "workstation-01",
+    "event_type": "login_failed",
+    "failed_attempts": 12,
+    "after_hours": false
+  },
+  {
+    "timestamp": "2026-12-10T08:14:00Z",
+    "source_ip": "198.51.100.22",
+    "username": "sara",
+    "device": "laptop-07",
+    "event_type": "login_success",
+    "failed_attempts": 0,
+    "after_hours": false
+  },
+  {
+    "timestamp": "2026-12-10T02:45:00Z",
+    "source_ip": "203.0.113.77",
+    "username": "root",
+    "device": "server-01",
+    "event_type": "admin_login",
+    "failed_attempts": 1,
+    "after_hours": true
+  },
+  {
+    "timestamp": "2026-12-10T09:05:00Z",
+    "source_ip": "192.0.2.44",
+    "username": "hamza",
+    "device": "mobile-02",
+    "event_type": "login_failed",
+    "failed_attempts": 6,
+    "after_hours": false
+  },
+  {
+    "timestamp": "2026-12-10T09:11:00Z",
+    "source_ip": "198.51.100.22",
+    "username": "sara",
+    "device": "laptop-07",
+    "event_type": "file_access",
+    "failed_attempts": 0,
+    "after_hours": false
+  }
+]
